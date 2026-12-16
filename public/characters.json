@@ -1,0 +1,962 @@
+{
+  "title": "Wow-Wow's Wonder Box",
+  "production": "ASA Media",
+  "credit": "Arrion S. Abernathy",
+  "source": "Meet the Alphabet Characters-1.pdf",
+  "characters": [
+    {
+      "id": "archie-ant",
+      "name": "Archie Ant",
+      "category": "alphabet",
+      "description": "",
+      "source_page": 1,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 20558,
+      "sha256": "54d648345d2b56febd085b5f5ea9a1f1bd68de1104ad6646f834483fb8b0dbed",
+      "url": "/assets/characters/alphabet/archie-ant.54d648345d2b.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "beanie-bear",
+      "name": "Beanie Bear",
+      "category": "alphabet",
+      "description": "Cuddly and caring best friends with Sammy Sloth",
+      "source_page": 1,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 29596,
+      "sha256": "946431ec095c60245149d218f642a6299c06b5de24d824b2dc33493ec43b7bac",
+      "url": "/assets/characters/alphabet/beanie-bear.946431ec095c.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "chloe-cat",
+      "name": "Chloe Cat",
+      "category": "alphabet",
+      "description": "Curious and clever best friends with Gerta Goat",
+      "source_page": 1,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 25872,
+      "sha256": "1231698f2a3ca24ce539ad703a3762a66186010197d4fbf766377583b6b1e46c",
+      "url": "/assets/characters/alphabet/chloe-cat.1231698f2a3c.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "ella-elephant",
+      "name": "Ella Elephant",
+      "category": "alphabet",
+      "description": "Gentle and caring best friends with Rosa Rabbit and Milo Meerkat",
+      "source_page": 1,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 30692,
+      "sha256": "7a686b31e84dce84e85f766c6f58466ee7fb48fe022bc9da2887c9ea0e717e62",
+      "url": "/assets/characters/alphabet/ella-elephant.7a686b31e84d.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "freddie-frog",
+      "name": "Freddie Frog",
+      "category": "alphabet",
+      "description": "Energetic and loves sports. Best friends with Tanya Turtle and Uggy Urchin",
+      "source_page": 2,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 21166,
+      "sha256": "9ac060150f55dc562e90ca2c93f6a5b3b120fd60bf82564fe1c101fedecb9cd5",
+      "url": "/assets/characters/alphabet/freddie-frog.9ac060150f55.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "gerta-goat",
+      "name": "Gerta Goat",
+      "category": "alphabet",
+      "description": "Funny and determined, best friends Chloe Cat",
+      "source_page": 2,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 20946,
+      "sha256": "5620d419c12ad8496db10138c6144a9a93385bcc7aecb4de46153806a6f5e07a",
+      "url": "/assets/characters/alphabet/gerta-goat.5620d419c12a.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "hannah-hippo",
+      "name": "Hannah Hippo",
+      "category": "alphabet",
+      "description": "",
+      "source_page": 2,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 19440,
+      "sha256": "c66e3ef4b4fd2140fb9c7a846fa11b09673760cf161a9e0be0d7cbd814eb009d",
+      "url": "/assets/characters/alphabet/hannah-hippo.c66e3ef4b4fd.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "izzy-iguana",
+      "name": "Izzy Iguana",
+      "category": "alphabet",
+      "description": "",
+      "source_page": 2,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 22772,
+      "sha256": "3c0afe9dae65f03506fd6561a9fef99fe363577bb5a32a407f349b8edbec7d2a",
+      "url": "/assets/characters/alphabet/izzy-iguana.3c0afe9dae65.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "joya-jackdaw",
+      "name": "Joya Jackdaw",
+      "category": "alphabet",
+      "description": "",
+      "source_page": 3,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 22542,
+      "sha256": "6484058716e9b1bc4bdc3ca2b821732d325b562e4e567e649565cccc4231eabd",
+      "url": "/assets/characters/alphabet/joya-jackdaw.6484058716e9.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "kent-kangaroo",
+      "name": "Kent Kangaroo",
+      "category": "alphabet",
+      "description": "",
+      "source_page": 3,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 22578,
+      "sha256": "d4ae5274caf976968d8b07d7bd0eef1cc151e6ba3bdda11be500a0a22084ee4b",
+      "url": "/assets/characters/alphabet/kent-kangaroo.d4ae5274caf9.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "lonny-lion",
+      "name": "Lonny Lion",
+      "category": "alphabet",
+      "description": "",
+      "source_page": 3,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 22660,
+      "sha256": "be30ac1da6f9c446da82a06b38ec70af462e88e9ae3f7c15020e1224f1615c6e",
+      "url": "/assets/characters/alphabet/lonny-lion.be30ac1da6f9.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "milo-meerkat",
+      "name": "Milo Meerkat",
+      "category": "alphabet",
+      "description": "",
+      "source_page": 3,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 19000,
+      "sha256": "820c99d170f73d662cbdaa13f18b549265dc0d387ebdc1d1eb46cc67f936e237",
+      "url": "/assets/characters/alphabet/milo-meerkat.820c99d170f7.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "nellie-newt",
+      "name": "Nellie Newt",
+      "category": "alphabet",
+      "description": "",
+      "source_page": 4,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 22802,
+      "sha256": "1876273ee0c949c7b940b1653f91e79bf280c75e2aaff60552bf4ba0bb2c9886",
+      "url": "/assets/characters/alphabet/nellie-newt.1876273ee0c9.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "ollie-octopus",
+      "name": "Ollie Octopus",
+      "category": "alphabet",
+      "description": "",
+      "source_page": 4,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 18930,
+      "sha256": "596d80c7eaeb96099622a5be12177b11bde7e4de51ce3966029bc89e651c05a6",
+      "url": "/assets/characters/alphabet/ollie-octopus.596d80c7eaeb.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "penny-penguin",
+      "name": "Penny Penguin",
+      "category": "alphabet",
+      "description": "",
+      "source_page": 4,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 19692,
+      "sha256": "050a13dbc2ab25d7eb051838836c166eb3f68064537d49493b02997c458d089a",
+      "url": "/assets/characters/alphabet/penny-penguin.050a13dbc2ab.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "quilla-quail",
+      "name": "Quilla Quail",
+      "category": "alphabet",
+      "description": "",
+      "source_page": 4,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 19030,
+      "sha256": "d017b12228971996c66694c08b7e337fe7e9faff905a1c1289ceb053d06ae33c",
+      "url": "/assets/characters/alphabet/quilla-quail.d017b1222897.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "rosa-rabbit",
+      "name": "Rosa Rabbit",
+      "category": "alphabet",
+      "description": "",
+      "source_page": 5,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 19932,
+      "sha256": "0aaaacb10df1165d0f6e90aa63b0d97c7530fa85c801a62b48be31de6e47fb55",
+      "url": "/assets/characters/alphabet/rosa-rabbit.0aaaacb10df1.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "sammy-sloth",
+      "name": "Sammy Sloth",
+      "category": "alphabet",
+      "description": "",
+      "source_page": 5,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 19118,
+      "sha256": "fec6d1e2158703ea3142e96c646e36b6a9e3ece81aa4c9bee147f60acb8c1a1d",
+      "url": "/assets/characters/alphabet/sammy-sloth.fec6d1e21587.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "tanya-turtle",
+      "name": "Tanya Turtle",
+      "category": "alphabet",
+      "description": "Inquisitive and smart. Best friends with Freddie Frog and Uggy Urchin. Hispanic heritage.",
+      "source_page": 5,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 24960,
+      "sha256": "485072d867d3f1f528546bbf673f94c633e8f2f4c3879e7f9e581e55c41f9d87",
+      "url": "/assets/characters/alphabet/tanya-turtle.485072d867d3.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "uggy-urchin",
+      "name": "Uggy Urchin",
+      "category": "alphabet",
+      "description": "",
+      "source_page": 5,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 23796,
+      "sha256": "4f8ce9a5302c3f718aeab6af0ca6ff568c10438122154268803546720fb3409c",
+      "url": "/assets/characters/alphabet/uggy-urchin.4f8ce9a5302c.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "vicky-vanga",
+      "name": "Vicky Vanga",
+      "category": "alphabet",
+      "description": "",
+      "source_page": 6,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 22590,
+      "sha256": "89d95ba276972b1e11b0018aa9f7be14690ee50c89e6db8a1f8020d0ddd94ddf",
+      "url": "/assets/characters/alphabet/vicky-vanga.89d95ba27697.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "willie-whale",
+      "name": "Willie Whale",
+      "category": "alphabet",
+      "description": "",
+      "source_page": 6,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 15004,
+      "sha256": "c874066e463bc50ae836cf3e7ab20336cd982fc6294126f0531c3afdd0174a2f",
+      "url": "/assets/characters/alphabet/willie-whale.c874066e463b.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "xena-xenopus",
+      "name": "Xena Xenopus",
+      "category": "alphabet",
+      "description": "",
+      "source_page": 6,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 15698,
+      "sha256": "d06577f900683c86569e556cb63ffe132ea7abef01e639511c6ab5d82b3c2881",
+      "url": "/assets/characters/alphabet/xena-xenopus.d06577f90068.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "yo-yo-yak",
+      "name": "Yo-Yo Yak",
+      "category": "alphabet",
+      "description": "",
+      "source_page": 6,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 19914,
+      "sha256": "ed4fa0b245ff70f86827a0c028eb351f5f3cd2f40250d1a2c5d0e26ae1abf2da",
+      "url": "/assets/characters/alphabet/yo-yo-yak.ed4fa0b245ff.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "zola-zebra",
+      "name": "Zola Zebra",
+      "category": "alphabet",
+      "description": "",
+      "source_page": 7,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 20678,
+      "sha256": "65071bb0eaacc8c2a0b59ef40139dc38f7851b7a48810f6b73d18ad8de576e19",
+      "url": "/assets/characters/alphabet/zola-zebra.65071bb0eaac.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "auntie-alpaca-teacher",
+      "name": "Auntie Alpaca, Teacher",
+      "category": "community",
+      "description": "",
+      "source_page": 7,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 20198,
+      "sha256": "fb41b9bf224adf38b27c39f4948e60359e2ac3843ce7c8d844522a5da288b6cd",
+      "url": "/assets/characters/community/auntie-alpaca-teacher.fb41b9bf224a.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "blaine-bloodhound-fireman",
+      "name": "Blaine Bloodhound, Fireman",
+      "category": "community",
+      "description": "",
+      "source_page": 7,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 26142,
+      "sha256": "323974cd337ccbe8a0636ea64f668e92b53ddc19e2b0f482da8e47c183c031f9",
+      "url": "/assets/characters/community/blaine-bloodhound-fireman.323974cd337c.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "dr-chia-chipmunk",
+      "name": "Dr. Chia Chipmunk",
+      "category": "community",
+      "description": "",
+      "source_page": 7,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 22814,
+      "sha256": "f36de7df5af811f0b05bb74b08c3deaaab691f829d6042a71703ab8599133aa7",
+      "url": "/assets/characters/community/dr-chia-chipmunk.f36de7df5af8.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "cheri-chinchilla-retail-worker",
+      "name": "Cheri Chinchilla, Retail Worker",
+      "category": "community",
+      "description": "",
+      "source_page": 8,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 19342,
+      "sha256": "41ff70ac8d51d4f65db880bf765182004758142c26a488c75e4542ff221f9b4b",
+      "url": "/assets/characters/community/cheri-chinchilla-retail-worker.41ff70ac8d51.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "farmer-claude-clydesdale",
+      "name": "Farmer Claude Clydesdale",
+      "category": "community",
+      "description": "",
+      "source_page": 8,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 30828,
+      "sha256": "1f685a466ce194a504306f0b48443e37ad07e99a893d311d6bdd0da4ab5dab7b",
+      "url": "/assets/characters/community/farmer-claude-clydesdale.1f685a466ce1.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "henry-hippo-retired-grandpa",
+      "name": "Henry Hippo, Retired Grandpa",
+      "category": "community",
+      "description": "",
+      "source_page": 8,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 28916,
+      "sha256": "e1dfef07ebbb911bcd4fd2561a6c262332fc943fe60f756e53f0f1fb07c0c9ad",
+      "url": "/assets/characters/community/henry-hippo-retired-grandpa.e1dfef07ebbb.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "jackie-jackdaw-business-man",
+      "name": "Jackie Jackdaw, Business Man",
+      "category": "community",
+      "description": "",
+      "source_page": 8,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 25132,
+      "sha256": "2a67b20f53398d82c4ac1f7cc5e2755163b7b0fc08a6fffae5f8c9f0b6fc376e",
+      "url": "/assets/characters/community/jackie-jackdaw-business-man.2a67b20f5339.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "officer-charlie-chimpanzee",
+      "name": "Officer Charlie Chimpanzee",
+      "category": "community",
+      "description": "",
+      "source_page": 9,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 20238,
+      "sha256": "5a1127f8d7f81a9aa2a07166942683bdaef3a322b61222994080f2f1d3e35ba4",
+      "url": "/assets/characters/community/officer-charlie-chimpanzee.5a1127f8d7f8.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "queeni-quail-the-matriarch",
+      "name": "Queeni Quail, The Matriarch",
+      "category": "community",
+      "description": "",
+      "source_page": 9,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 25362,
+      "sha256": "aa7880851fc816319b54ea3e2c8d2907f5fc7c1259527ba5b9341f44ab7e6c42",
+      "url": "/assets/characters/community/queeni-quail-the-matriarch.aa7880851fc8.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "shelly-sheep",
+      "name": "Shelly Sheep",
+      "category": "community",
+      "description": "",
+      "source_page": 9,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 18258,
+      "sha256": "22d05563ad765ec429aba9578fa2f3c5ece33bebac3fc821991911114120a26d",
+      "url": "/assets/characters/community/shelly-sheep.22d05563ad76.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "yanni-yak-construction-worker",
+      "name": "Yanni Yak, Construction Worker",
+      "category": "community",
+      "description": "",
+      "source_page": 9,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 25890,
+      "sha256": "b5bd5704028ea2fe725401e5e650f95074d918ae403b709caa6d50e198a29212",
+      "url": "/assets/characters/community/yanni-yak-construction-worker.b5bd5704028e.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "ziggy-zebra-postman",
+      "name": "Ziggy Zebra, Postman",
+      "category": "community",
+      "description": "",
+      "source_page": 10,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 25762,
+      "sha256": "42577b06370ed1057ec3c9ee9048a171795e4b17ea7de3f9cd988fd76e7ccc5d",
+      "url": "/assets/characters/community/ziggy-zebra-postman.42577b06370e.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "human-child-characters",
+      "name": "Human Child Characters",
+      "category": "group",
+      "description": "Represents each color.",
+      "source_page": 10,
+      "source_dimensions": [
+        1672,
+        941
+      ],
+      "width": 1200,
+      "height": 675,
+      "bytes": 181204,
+      "sha256": "ed05954f9a5119ea2c2172e00ec737b0b83f5a21af92046b638879c353e9fd9e",
+      "url": "/assets/characters/group/human-child-characters.ed05954f9a51.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "miss-wow-wow",
+      "name": "Miss Wow Wow",
+      "category": "hosts",
+      "description": "",
+      "source_page": 11,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 29978,
+      "sha256": "4aa5289492a5fbb1dbb16c2929fe95ac5a6b16fb05941511756b564383f7ee6e",
+      "url": "/assets/characters/hosts/miss-wow-wow.4aa5289492a5.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "mr-mao",
+      "name": "Mr. Mao",
+      "category": "hosts",
+      "description": "",
+      "source_page": 11,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 26978,
+      "sha256": "c187f990d2f95d716cbc6a0dc6c3668b0c76ed5ae29faf7611748969a84ecbdc",
+      "url": "/assets/characters/hosts/mr-mao.c187f990d2f9.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "rubie-red",
+      "name": "Rubie Red",
+      "category": "colors",
+      "description": "Hi my name is Ruby. My name begins with the letter Rr and my favorite color is red! Both my name Ruby and the color red both begin with the letter Rr.",
+      "source_page": 11,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 26792,
+      "sha256": "83298ee87ee8742a89af04492ff2a1b4d90c6bc3aff535bcf2a811337faa37e6",
+      "url": "/assets/characters/colors/rubie-red.83298ee87ee8.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "osbert-orange",
+      "name": "Osbert Orange",
+      "category": "colors",
+      "description": "",
+      "source_page": 11,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 18194,
+      "sha256": "fa476070a68a0e60dac3116dc85e32762f4bc414a2b1d551b80ecd3665a7023f",
+      "url": "/assets/characters/colors/osbert-orange.fa476070a68a.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "yueyue-yellow",
+      "name": "YueYue Yellow",
+      "category": "colors",
+      "description": "",
+      "source_page": 12,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 22508,
+      "sha256": "ca15483dbd37a6f0fe8277882c07827fddcb106b67903648bf757f17b477f497",
+      "url": "/assets/characters/colors/yueyue-yellow.ca15483dbd37.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "greg-green",
+      "name": "Greg Green",
+      "category": "colors",
+      "description": "",
+      "source_page": 12,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 15072,
+      "sha256": "4ee395c92749a229b4fa88d7c78cb120be3e44516da3f6f6ddae1f1f9d5ef905",
+      "url": "/assets/characters/colors/greg-green.4ee395c92749.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "indy-indigo",
+      "name": "Indy Indigo",
+      "category": "colors",
+      "description": "",
+      "source_page": 12,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 17942,
+      "sha256": "7e689ed097cff914c7414d5189e38085732bdbbd4e8ec2d8e7310b835a5b0dfd",
+      "url": "/assets/characters/colors/indy-indigo.7e689ed097cf.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "violet-violet",
+      "name": "Violet Violet",
+      "category": "colors",
+      "description": "",
+      "source_page": 12,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 27400,
+      "sha256": "480d8bb2da1ac603dfe65bd2f6bb6bbde6c667816af84b8cc08e40b9e8edc3ac",
+      "url": "/assets/characters/colors/violet-violet.480d8bb2da1a.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "pari-pink",
+      "name": "Pari Pink",
+      "category": "colors",
+      "description": "",
+      "source_page": 13,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 25740,
+      "sha256": "090e21ece9c6107a426fc98f209fd59c4c60e63a2c0aaed6510e1e681bd60349",
+      "url": "/assets/characters/colors/pari-pink.090e21ece9c6.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "peaches-peach",
+      "name": "Peaches Peach",
+      "category": "colors",
+      "description": "",
+      "source_page": 13,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 27582,
+      "sha256": "128bba6416ed65f1b15b135141f964e7b8cec615679550cdde3b6e3de0e46f32",
+      "url": "/assets/characters/colors/peaches-peach.128bba6416ed.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "bunsei-brown",
+      "name": "Bunsei Brown",
+      "category": "colors",
+      "description": "",
+      "source_page": 13,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 23036,
+      "sha256": "9ada559b2cf6524c5c3777c17358a67bc87a2b0cdc953b5368d56f915efc9291",
+      "url": "/assets/characters/colors/bunsei-brown.9ada559b2cf6.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "wiley-white",
+      "name": "Wiley White",
+      "category": "colors",
+      "description": "",
+      "source_page": 13,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 26482,
+      "sha256": "216b7115bb43f7fa2e6a43abfa116149c0b8078ff08c3de965fdebd2a433b440",
+      "url": "/assets/characters/colors/wiley-white.216b7115bb43.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "tanner-tan",
+      "name": "Tanner Tan",
+      "category": "colors",
+      "description": "",
+      "source_page": 14,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 20436,
+      "sha256": "a494bf9c2fb8ca07d9119e5cbc60f609d89e9143d3752117565af432f40848eb",
+      "url": "/assets/characters/colors/tanner-tan.a494bf9c2fb8.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "bella-black",
+      "name": "Bella Black",
+      "category": "colors",
+      "description": "",
+      "source_page": 14,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 28348,
+      "sha256": "b2b599f1302f0e30712301f306d35fc5f3ee89a29d65b4c58a3c33bddd031de8",
+      "url": "/assets/characters/colors/bella-black.b2b599f1302f.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    },
+    {
+      "id": "graya-gray",
+      "name": "Graya Gray",
+      "category": "colors",
+      "description": "",
+      "source_page": 14,
+      "source_dimensions": [
+        1408,
+        768
+      ],
+      "width": 1200,
+      "height": 655,
+      "bytes": 31396,
+      "sha256": "fb4caa22e2c81bb557f1bcc56a03afd7313f74ba9d7455587cd804da15c94dee",
+      "url": "/assets/characters/colors/graya-gray.fb4caa22e2c8.webp",
+      "credit": "Arrion S. Abernathy",
+      "production": "ASA Media"
+    }
+  ]
+}

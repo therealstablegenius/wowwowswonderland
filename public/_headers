@@ -1,0 +1,6 @@
+/assets/characters/*
+  Cache-Control: public, max-age=31536000, immutable
+/characters.json
+  Cache-Control: no-cache
+/
+  Cache-Control: no-cache

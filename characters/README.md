@@ -1,5 +1,9 @@
 # Meet the cast
 
+**Current production: Wow-Wow's Wonder Box — ASA Media. Character credit: Arrion S. Abernathy.**
+
+The latest supplied 14-page guide is represented by the [current machine-readable catalog](../public/characters.json) and [53 web illustrations](../public/assets/characters). The guide below documents an earlier edition; where names differ, use the current catalog.
+
 [Open the illustrated cast guide](meet-the-alphabet-characters.pdf) · [View the earlier edition](archive/characters.pdf) · [Restore the original PDFs](source/README.md)
 
 The 13-page guide introduces 25 alphabet characters, 12 adults and 12 children who represent colors. The page numbers below refer to that edition. Miss Wow leads the carpet greeting and chooses the helper of the day in the [classroom routine](../curriculum/january.md). Auntie Alpaca is the teacher listed in the illustrated guide.
