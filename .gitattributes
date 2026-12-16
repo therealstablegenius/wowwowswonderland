@@ -1,0 +1,6 @@
+*.md text eol=lf
+*.py text eol=lf
+*.png binary
+*.webp binary
+*.pdf binary
+*.pdf.[0-9][0-9][0-9] binary
